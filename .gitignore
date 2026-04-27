@@ -1,0 +1,29 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Data files
+data/raw/*.csv
+data/processed/*.csv
+
+# Outputs
+outputs/reports/*.csv
+outputs/run_metadata/*.json
+outputs/pipeline.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+docs/
